@@ -1,0 +1,16 @@
+[package]
+name = "lau-numerical-agents"
+version = "0.1.0"
+edition = "2021"
+description = "Numerical methods for agent systems"
+license = "MIT"
+repository = "https://github.com/SuperInstance/lau-numerical-agents"
+
+[dependencies]
+nalgebra = { version = "0.33", features = ["serde-serialize"] }
+serde = { version = "1", features = ["derive"] }
+num-traits = "0.2"
+num-complex = "0.4"
+
+[dev-dependencies]
+approx = "0.5"
